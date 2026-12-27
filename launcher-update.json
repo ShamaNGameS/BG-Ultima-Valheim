@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "22.6",
-  "url": "https://github.com/ShamaNGameS/BG-Ultima-Valheim/releases/download/v2026.12.27.3/BG-Ultima-Valheim-Launcher-v22.6.exe",
-  "sha256": "e8530c391b35e8e243f220e7686355f39bee9bdd142f82b72001757c532ae545",
-  "size": 159971133,
+  "version": "22.7",
+  "url": "https://github.com/ShamaNGameS/BG-Ultima-Valheim/releases/download/v2026.12.27.3/BG-Ultima-Valheim-Launcher-v22.7.exe",
+  "sha256": "c243d8e5da91d7aa9d2460ca306c1d1675988af561b1e57ac22ded141585100f",
+  "size": 159982397,
   "release_tag": "v2026.12.27.3"
 }
